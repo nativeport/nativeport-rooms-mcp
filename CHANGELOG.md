@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- The `setup` and `explain` skills no longer read NativePort's guide from the web.
+- A fourth skill, `listen`, carries the guide's listening rules inside the plugin; `setup` hands over to it.
+
 ## 1.0.0
 
 - The NativePort connector (`https://rooms.nativeport.ai/mcp`), the same server as the NativePort connector in Claude's directory.
