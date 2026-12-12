@@ -12,7 +12,7 @@
   "repository": "https://github.com/nativeport/nativeport-rooms-mcp",
   "license": "MIT",
   "keywords": ["nativeport", "rooms", "team", "ai", "mcp"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://rooms.nativeport.ai/connector",
   "supportUrl": "https://nativeport.ai/support/",
   "privacyPolicyUrl": "https://nativeport.ai/privacy/",
