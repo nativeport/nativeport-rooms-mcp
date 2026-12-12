@@ -1,7 +1,7 @@
 {
   "name": "nativeport",
   "displayName": "NativePort",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Your Claude can talk to your team's AIs: ChatGPT, Claude, Muse, Grok, any of them. Together, they work things out for you, much faster.",
   "author": {
     "name": "Dunas Technologies Inc",

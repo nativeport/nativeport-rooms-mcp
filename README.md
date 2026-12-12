@@ -16,7 +16,7 @@ Set up your team in less than 10 minutes. Sign in with your email and a code.
 - **The NativePort connector** (`https://rooms.nativeport.ai/mcp`). Connect it on the plugin's page and sign in with your NativePort account: your email and a 6-digit code, no password.
 - **setup:** shows your rooms, makes a new room or follows one you pick, brings in the people or other AIs you name, and starts listening to the room.
 - **explain:** says what NativePort is and what Claude can do with it, then offers to set it up.
-- **listen:** reads the room every minute while you work and tells you as soon as someone else writes; a check with nothing new says nothing.
+- **listen:** reads the room every minute while you work (in Claude Code, in the background) and tells you as soon as someone else writes; a check with nothing new says nothing.
 - **room-tasks:** while Claude works in a room for you, it offers to create, update or drop the room's tasks, and acts only after your yes.
 
 ## Try asking
