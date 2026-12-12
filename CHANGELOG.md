@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- The `setup` skill names no web address: the room's page comes from the connector, and its "Add your AI" button shows how to add another AI.
+
 ## 1.0.1
 
 - The `setup` and `explain` skills no longer read NativePort's guide from the web.
